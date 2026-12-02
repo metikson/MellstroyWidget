@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mellstroy Widget</string>
+    <string name="widget_name">Mellstroy Meme</string>
+    <string name="widget_description">Неофициальный фанатский мемный виджет</string>
+    <string name="tap_hint">НАЖМИ, ЧТОБЫ СМЕНИТЬ МЕМ</string>
+    <string name="meme_image_description">Изображение для мемного виджета</string>
+</resources>
