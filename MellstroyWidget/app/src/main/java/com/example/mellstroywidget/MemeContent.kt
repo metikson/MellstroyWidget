@@ -12,10 +12,10 @@ data class Meme(
  */
 object MemeContent {
     val memes = listOf(
-        Meme("Когда сказал, что всё под контролем", R.drawable.meme_01),
-        Meme("Ну это уже совсем другая история", R.drawable.meme_02),
-        Meme("Главное — уверенность", R.drawable.meme_03),
-        Meme("Я всё предусмотрел", R.drawable.meme_01),
+        Meme("ОМАЙГАД", R.drawable.meme_01),
+        Meme("Я УЖЕ КРАСНЫЙ", R.drawable.meme_02),
+        Meme("СПАСИБО ХОРОШО", R.drawable.meme_03),
+        Meme("НЕ,ЕЩЁ ПОСИДИМ,ЕЩЁ ПОСИДИМ", R.drawable.meme_01),
         Meme("А что вообще происходит?", R.drawable.meme_02),
         Meme("Это было неожиданно", R.drawable.meme_03)
     )
