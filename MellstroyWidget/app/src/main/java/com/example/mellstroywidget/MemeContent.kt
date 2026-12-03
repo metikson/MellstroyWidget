@@ -12,7 +12,7 @@ data class Meme(
  */
 object MemeContent {
     val memes = listOf(
-        Meme("БУРМАЛДЕЦ ЧЕКУНЕЦ", R.drawable.meme_01),
+        Meme("БУРМАЛДЕЦ-ЧЕКУНЕЦ", R.drawable.meme_01),
         Meme("Я УЖЕ КРАСНЫЙ", R.drawable.meme_02),
         Meme("СПАСИБО ХОРОШО", R.drawable.meme_03),
         
